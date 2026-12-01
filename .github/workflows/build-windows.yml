@@ -1,0 +1,40 @@
+
+name: Build Windows PC Edition
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm install
+
+      - name: Compilar jogo Windows
+        run: npm run dist:win
+
+      - name: Disponibilizar executáveis
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dragon-Warriors-Zenkaishin-PC-Windows
+          path: dist/*.exe
+          if-no-files-found: error
+          retention-days: 30
+￼Enter
