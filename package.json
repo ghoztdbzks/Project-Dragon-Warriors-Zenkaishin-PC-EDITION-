@@ -7,7 +7,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
-    "dist:win": "electron-builder --win portable nsis"
+    "dist:win": "electron-builder --win portable nsis --publish never"
   },
   "devDependencies": {
     "electron": "^39.2.0",
