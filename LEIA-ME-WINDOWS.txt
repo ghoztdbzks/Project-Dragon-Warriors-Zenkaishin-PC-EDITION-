@@ -1,0 +1,30 @@
+DRAGON WARRIORS ZENKAISHIN — WINDOWS PC EDITION
+
+Este pacote transforma a PC Edition HTML5 em um aplicativo desktop Windows usando Electron.
+
+COMO GERAR O EXECUTÁVEL (.EXE)
+1. Em um PC com Windows 10 ou 11, instale o Node.js LTS: https://nodejs.org/
+2. Extraia todo o conteúdo deste ZIP para uma pasta.
+3. Dê dois cliques em GERAR_EXE_NO_WINDOWS.bat.
+4. Aguarde o download das dependências e a compilação (é necessária conexão com a internet na primeira vez).
+5. Abra a pasta dist.
+
+ARQUIVOS GERADOS
+- Dragon-Warriors-Zenkaishin-1.0.0-x64.exe (portable, abre sem instalador)
+- instalador Windows NSIS (nome semelhante, com opção de criar atalhos)
+
+OBSERVAÇÕES
+- O jogo abre em uma janela própria do Windows.
+- Teclado, mouse e controles USB são encaminhados ao jogo pelo Chromium/Electron.
+- O multiplayer continua usando o servidor online configurado no jogo; o servidor não é incluído neste executável.
+- O CTRL oculta o tutorial de comandos, conforme a implementação HTML incluída.
+- O arquivo EXE final é gerado no Windows pelo script. Este pacote ainda não contém um EXE compilado.
+
+GERAR O EXE PELA NUVEM (SEM TER PC)
+O pacote também inclui .github/workflows/build-windows.yml.
+1. Envie os arquivos extraídos para a raiz do seu repositório GitHub.
+2. Abra a aba Actions do repositório.
+3. Escolha "Build Windows EXE" e toque em "Run workflow".
+4. Quando terminar, abra a execução concluída e baixe o artefato "Dragon-Warriors-Zenkaishin-Windows".
+
+A compilação ocorre em uma máquina Windows hospedada pelo GitHub. O GitHub pode exigir que Actions esteja habilitado no repositório.

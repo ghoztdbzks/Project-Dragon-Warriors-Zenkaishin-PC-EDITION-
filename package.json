@@ -1,0 +1,28 @@
+{
+  "name": "dragon-warriors-zenkaishin-pc",
+  "version": "1.0.0",
+  "description": "Dragon Warriors Zenkaishin - PC Edition",
+  "main": "main.js",
+  "author": "Dragon Warriors Zenkaishin",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable nsis"
+  },
+  "devDependencies": {
+    "electron": "^39.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.dragonwarriors.zenkaishin",
+    "productName": "Dragon Warriors Zenkaishin",
+    "asar": true,
+    "files": ["index.html", "main.js", "package.json"],
+    "directories": { "output": "dist" },
+    "win": {
+      "target": ["portable", "nsis"],
+      "artifactName": "Dragon-Warriors-Zenkaishin-${version}-${arch}.${ext}"
+    },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true }
+  }
+}

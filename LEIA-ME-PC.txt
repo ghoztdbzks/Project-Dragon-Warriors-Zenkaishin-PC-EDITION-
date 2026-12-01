@@ -1,0 +1,23 @@
+DRAGON WARRIORS ZENKAISHIN — PC EDITION (TESTE 3)
+
+CORREÇÕES DESTA VERSÃO
+- Ajuste do tratamento de teclado para evitar teclas presas quando a janela perde o foco.
+- Ctrl esquerdo ou direito fecha o tutorial fixo de comandos; a escolha fica salva neste navegador.
+- Os atalhos padrão permanecem iguais aos mostrados no tutorial.
+
+TECLADO PADRÃO
+- A/D ou setas: mover; Espaço: pular; J: soco; K: golpe de Ki.
+- E: transformar; Q: Kaioken; C: recarregar Ki; U: aura.
+- Esc: menu; F: tela cheia; Ctrl: fechar o tutorial de teclas.
+- Configure em OPÇÕES > CONFIGURAR TECLADO E CONTROLE.
+
+CONTROLE USB / BLUETOOTH
+- Analógico esquerdo / direcional: mover.
+- A: pular; X: soco; Y: Ki; B: transformar; LB: Kaioken; RT: recarregar; RB: aura; Start: menu.
+- Compatibilidade via Gamepad API do navegador; teste físico ainda recomendado.
+
+PUBLICAÇÃO
+- HTML5 para Game Jolt e itch.io: extraia o ZIP e envie o conteúdo como jogo HTML5, usando index.html como página inicial.
+- Este pacote não é um executável Windows (.exe).
+- Multiplayer preservado: wss://goku-jornada-v12.onrender.com.
+- A versão Android original não foi alterada.
